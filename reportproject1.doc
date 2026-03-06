@@ -1,0 +1,199 @@
+﻿
+      <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+      <head>
+        <meta charset='utf-8'>
+        <title>Converted from Markdown</title>
+        <!--[if gte mso 9]>
+        <xml>
+          <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotPromptForConvert/>
+            <w:DoNotShowInsertAsIcon/>
+          </w:WordDocument>
+        </xml>
+        <![endif]-->
+        <style>
+          @page {
+            size: A4;
+            margin: 2.54cm;
+          }
+          body { 
+            font-family: 'Times New Roman', serif; 
+            font-size: 12pt;
+            line-height: 1.5; 
+            margin: 0;
+            padding: 0;
+            color: #000;
+          }
+          h1 { font-size: 18pt; font-weight: bold; margin: 12pt 0 6pt 0; }
+          h2 { font-size: 16pt; font-weight: bold; margin: 12pt 0 6pt 0; }
+          h3 { font-size: 14pt; font-weight: bold; margin: 12pt 0 6pt 0; }
+          p { margin: 6pt 0; }
+          code { 
+            font-family: 'Courier New', monospace;
+            background-color: #f5f5f5;
+            padding: 2pt;
+            border: 1pt solid #ddd;
+          }
+          pre { 
+            font-family: 'Courier New', monospace;
+            background-color: #f5f5f5;
+            padding: 6pt;
+            border: 1pt solid #ddd;
+            margin: 6pt 0;
+            white-space: pre-wrap;
+          }
+          blockquote { 
+            border-left: 3pt solid #ccc;
+            margin: 6pt 0;
+            padding-left: 12pt;
+            font-style: italic;
+          }
+          table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 6pt 0;
+          }
+          th, td {
+            border: 1pt solid #000;
+            padding: 3pt 6pt;
+            text-align: left;
+          }
+          th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+          }
+          ul, ol {
+            margin: 6pt 0;
+            padding-left: 24pt;
+          }
+          li {
+            margin: 3pt 0;
+          }
+        </style>
+      </head>
+      <body>
+        <h1>Индивидуальный проект 1</h1>
+<p>Студент: Филиппов Рудольф Павлович
+Группа: НБИбд-02-25
+Студенческий билет: 1132250455
+Логин: rpfilippov
+Дата: 6 марта 2026 г.</p>
+<h1>Введение</h1>
+<p>Цель работы: создать персональный веб-сайт для публикации результатов выполнения лабораторных работ по дисциплине &quot;Операционные системы&quot;. Сайт должен содержать информацию о студенте, структурированные материалы по лабораторным работам №1-4, включая видеоскринкасты, отчеты в различных форматах и презентации.</p>
+<h1>Ход выполнения работы</h1>
+<h2>1. Планирование структуры сайта</h2>
+<p>Перед началом разработки была продумана структура сайта:</p>
+<p>Шапка с персональными данными студента</p>
+<p>Навигационные вкладки для переключения между лабораторными работами</p>
+<p>Для каждой работы:</p>
+<p>Ссылки на плейлисты (Rutube и VK)</p>
+<p>Четыре типа скринкастов</p>
+<p>Отчеты в трех форматах + архив</p>
+<p>Презентации в трех форматах</p>
+<p>Ссылка на репозиторий GitHub</p>
+<h2>2. Создание HTML-файла</h2>
+<p>Был создан файл index.html со следующим содержимым:</p>
+<h2>2.1. Подключение стилей</h2>
+<p>В секции <style> были определены:</p>
+<p>Градиентный фон для всей страницы</p>
+<p>Стили для шапки профиля с закругленными углами и полупрозрачным фоном</p>
+<p>Оформление информационных карточек с данными студента</p>
+<p>Стили для кнопок-вкладок с эффектами наведения</p>
+<p>Адаптивная сетка для размещения контента</p>
+<h2>2.2. Создание структуры HTML</h2>
+<p>Шапка профиля:</p>
+<p>html</p>
+<div class="profile-header">
+    <h1>Филиппов Рудольф Павлович</h1>
+    <div>Личное портфолио по предмету "Операционные системы"</div>
+    <div class="profile-info">
+        <div>👥 Группа: НБИбд-02-25</div>
+        <div>📅 Учебный год: 2025-2026</div>
+        <div>🎓 Студенческий №: 1132250455</div>
+        <div>🔑 Логин: rpfilippov</div>
+    </div>
+</div>
+Навигационные вкладки:
+
+<p>html</p>
+<div class="lab-tabs">
+    <button onclick="showLab(1)">Лабораторная 1</button>
+    <button onclick="showLab(2)">Лабораторная 2</button>
+    <button onclick="showLab(3)">Лабораторная 3</button>
+    <button onclick="showLab(4)">Лабораторная 4</button>
+</div>
+
+<h2>2.3. Наполнение контентом</h2>
+<p>Для каждой лабораторной работы были созданы блоки с:</p>
+<p>Заголовком и ссылкой на релиз</p>
+<p>Двумя ссылками на плейлисты</p>
+<p>Четырьмя скринкастами (каждый с двумя платформами)</p>
+<p>Тремя отчетами и архивом</p>
+<p>Тремя презентациями</p>
+<p>Ссылкой на общий репозиторий</p>
+<h2>2.4. Добавление интерактивности</h2>
+<p>Была написана JavaScript-функция для переключения между лабораторными работами:</p>
+<p>javascript
+function showLab(labNumber) {
+    // Скрываем все лабораторные
+    document.getElementById(&#39;lab1&#39;).classList.remove(&#39;active&#39;);
+    document.getElementById(&#39;lab2&#39;).classList.remove(&#39;active&#39;);
+    document.getElementById(&#39;lab3&#39;).classList.remove(&#39;active&#39;);
+    document.getElementById(&#39;lab4&#39;).classList.remove(&#39;active&#39;);</p>
+<pre><code>// Показываем выбранную
+document.getElementById(&#39;lab&#39; + labNumber).classList.add(&#39;active&#39;);
+
+// Обновляем активную кнопку
+let buttons = document.getElementsByClassName(&#39;tab-button&#39;);
+for(let i = 0; i &lt; buttons.length; i++) {
+    buttons[i].classList.remove(&#39;active&#39;);
+}
+buttons[labNumber - 1].classList.add(&#39;active&#39;);
+</code></pre>
+<p>}</p>
+<h1>3. Добавление всех ссылок на лабораторные работы</h1>
+<p>Были добавлены ссылки для:</p>
+<p>Лабораторная работа №1:</p>
+<p>Rutube плейлист: <a href="https://rutube.ru/plst/1502949">https://rutube.ru/plst/1502949</a></p>
+<p>VK плейлист: <a href="https://vkvideo.ru/playlist/-236382434_1">https://vkvideo.ru/playlist/-236382434_1</a></p>
+<p>Скринкасты выполнения, защиты, подготовки отчета и презентации</p>
+<p>Отчеты в .md, .doc, .pdf форматах</p>
+<p>Презентации в .pdf, .html, .md форматах</p>
+<p>Репозиторий: <a href="https://github.com/rpfilippovdk3n55">https://github.com/rpfilippovdk3n55</a></p>
+<p>Аналогично для работ №2, №3, №4 с соответствующими ссылками.</p>
+<h1>4. Тестирование и отладка</h1>
+<p>В процессе создания возникли следующие трудности:</p>
+<p>Неработающие вкладки - добавлена JavaScript-функция</p>
+<p>Проблема с отображением - исправлены пути к файлам</p>
+<p>Адаптация под мобильные устройства - добавлены медиа-запросы</p>
+<h1>5. Публикация на GitHub</h1>
+<p>Создан репозиторий portfolio-filippovrp</p>
+<p>Загружен файл index.html</p>
+<p>В настройках репозитория включен GitHub Pages</p>
+<p>Сайт стал доступен по адресу: <a href="https://rpfilippov.github.io/portfolio-filippovrp">https://rpfilippov.github.io/portfolio-filippovrp</a></p>
+<h1>Заключение</h1>
+<p>В результате выполнения работы был создан личный сайт-портфолио для публикации результатов лабораторных работ по операционным системам. Сайт содержит все необходимые материалы за первый семестр и имеет удобную навигацию для просмотра работ.</p>
+<p>Ключевые особенности разработанного сайта:</p>
+<p>Современный дизайн с градиентами</p>
+<p>Адаптивная верстка для всех устройств</p>
+<p>Удобная навигация по вкладкам</p>
+<p>Интеграция с видео-платформами Rutube и VK</p>
+<p>Прямые ссылки на отчеты и презентации</p>
+<p>Связь с GitHub-репозиторием</p>
+<p>Сайт готов к использованию и будет пополняться новыми лабораторными работами по мере их выполнения.</p>
+<p>Приложение
+Использованные технологии:</p>
+<p>HTML5</p>
+<p>CSS3 (Flexbox, Grid, анимации)</p>
+<p>JavaScript</p>
+<p>GitHub Pages</p>
+<p>Ссылки:</p>
+<p>Репозиторий проекта: <a href="https://github.com/rpfilippovdk3n55/portfolio">https://github.com/rpfilippovdk3n55/portfolio</a>
+Сайт: <a href="https://rpfilippovdk3n55.github.io/portfolio/">https://rpfilippovdk3n55.github.io/portfolio/</a></p>
+<p><em>Отчет выполнен студентом группы НБИбд-02-25 Филипповым Р.П.</em></p>
+
+      </body>
+      </html>
+    
